@@ -40,3 +40,6 @@ Every application start runs `PluginManager` internal service that goes through 
 We won't give Full Trust access by default to plugins in order to prevent any malicious actions by not-authorized plugins. Nobody wants to allow the unknown plugins to do anything they want on the host computer. Really.
 
 Full Trust access is given to plugins that was signed with my own release private key. If your plugin implements a very nice and useful feature that requires Full Trust access, [contact the author](https://github.com/GoldRenard).
+
+## Simple plugin example
+Please take a look at [this project](https://github.com/GoldRenard/DMOAdvancedLauncher/tree/master/PluginSample).
