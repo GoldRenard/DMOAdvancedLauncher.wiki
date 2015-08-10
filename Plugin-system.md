@@ -35,3 +35,8 @@ Every application start runs `PluginManager` internal service that goes through 
 | SecurityPermission    | Execution, SerializationFormatter, Assertion | Execution and serialization support. Service implementations may assert some plugin calls |
 | FileIOPermission      | PathDiscovery, Read                          | FileSystem access only for application's BaseDirectory and resource folder (read-only) |
 | FileIOPermission      | PathDiscovery, Read, Write                   | FileSystem full access only for 3rd-party launcher's resources (`EnvironmentManager.Resources3rdPath` or `%APPDATA%\GoldRenard\AdvancedLauncher\Resources`) |
+
+##### How to get Full Trust permission access
+We won't give Full Trust access by default to plugins in order to prevent any malicious actions by not-authorized plugins. Nobody wants to allow the unknown plugins to do anything they want on the host computer. Really.
+
+Full Trust access is given to plugins that was signed with my own release private key. If your plugin implements a very nice and useful feature that requires Full Trust access, [contact the author](https://github.com/GoldRenard).
