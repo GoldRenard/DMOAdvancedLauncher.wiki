@@ -8,31 +8,33 @@ Hello! We would like to present to you the custom Digimon Masters Online\* launc
 ![preview](https://raw.githubusercontent.com/GoldRenard/DMOAdvancedLauncher/master/Shared/Assets/preview.png)
 
 ### Overview and features
-**DMO Advanced Launcher** supports ADMO ([Aeria](http://www.aeriagames.com/playnow/dmus/)), GDMO ([Joymax](http://www.joymax.com/dmo/)), KDMO ([www.digimonmasters.com](www.digimonmasters.com) and [IMBC](http://dm.imbc.com/)) servers. Unfortunately, not all features are supported for all servers. For example, Digimon Rotation and Community pages aren't available for ADMO.
+**DMO Advanced Launcher** supports ADMO ([Aeria](http://www.aeriagames.com/playnow/dmus/)), GDMO ([GameKing](http://dmo.gameking.com/)), KDMO ([www.digimonmasters.com](http://www.digimonmasters.com) and [IMBC](http://dm.imbc.com/)) servers. Unfortunately, not all features are supported for all servers. For example, Digimon Rotation and Community pages aren't available for ADMO.
 Functionality is distributed into different categories:
 
 - [A] - supported for Aeria mode;
-- [G] - supported for Joymax mode;
+- [G] - supported for GameKing mode;
 - [K] - supported for Korean mode (both www.digimonmasters.com and IMBC);
 - [S] - supported for any mode.
 
 #### Main features:
 - [G|K] Rotation of top Digimons of your guild
 - [G|K] Stay Up-to-Date! Getting information about any guild (ranking, reputation, list of tamers, digimons, etc)
-- [G] Joymax news
-- [S] Twitter statuses loaded by Twitter API 1.1 JSON user timeline
+- [G] GameKing news
+- [S] Community Twitter statuses (@DMOWiki by default or @dmo_russian for Russian users)
 - [S] Checking and installing game updates (disabled by default)
 - [S] Screenshot gallery
 - [S] Let the game meets. Possibility of change some game resources like login background, dialogs, etc.
-- [S] Launching game through AppLocale (fixing codepage troubles like bad cyrillic at guild chat)
+- [S] Launching the game through AppLocale, NTLEA or Locale Emulator (fixing codepage troubles like bad cyrillic at guild chat)
 - [S] Profile system. You can make many profiles for every server/account/etc.
+
+Note: GameKing DigiRotation and Community pages are temporary unavailable (GameKing still not provide digimon/guild ranking pages).
 
 ### System Requirements
 - Windows Vista SP2 / Windows 7 SP1 / Windows 8 / Windows 8.1 / Windows 10
 - Microsoft .NET Framework 4.5
 
 ### Help with Translations
-We will be happy to get your help with translation the launcher into other languages. Look at the [Languages](https://github.com/GoldRenard/DMOAdvancedLauncher/tree/master/AdvancedLauncher/Languages) folder of root launcher's folder. Use [Template_for_translation.txt](https://github.com/GoldRenard/DMOAdvancedLauncher/blob/master/AdvancedLauncher/Languages/Template_for_translation.txt) as template. Also you can correct my English translation. I know that current is bad xD
+We will be happy to get your help with translation the launcher into other languages. Look at the [Languages](https://github.com/GoldRenard/DMOAdvancedLauncher/tree/master/AdvancedLauncher/Languages) folder of root launcher's folder. Use [Template_for_translation.txt](https://github.com/GoldRenard/DMOAdvancedLauncher/blob/master/AdvancedLauncher/Languages/Template_for_translation.txt) as template. Also you can correct our English translation. I know that current is bad xD
 Please [send an email](mailto:goldrenard@gmail.com) with your translations.
 
 ### Known issues
