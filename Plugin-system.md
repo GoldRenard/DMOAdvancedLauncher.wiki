@@ -11,6 +11,7 @@ Online documentation of SDK is available [here](http://goldrenard.github.io/DMOA
 
 ##### Initialization pipeline
 Every application start runs `PluginManager` internal service that goes through the following steps:
+
 1. Scans `%APPLICATION_ROOT%/Plugins` folder for dlls
 2. Scans each loaded dll for types with implemented [IPlugin](http://goldrenard.github.io/DMOAdvancedLauncher/sdkdocs/interface_advanced_launcher_1_1_s_d_k_1_1_management_1_1_plugins_1_1_i_plugin.html) interface.
 3. Initializes each type that was found:
