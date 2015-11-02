@@ -1,5 +1,25 @@
 # DMO Advanced Launcher Changelog:
 
+## Version 3.2.140
+
+#### Bug fixes
+ - Fixed app crash caused by account logging in process
+ - Fixed app crash caused by instance check process
+ - Fixed app crash caused by changing current profile on Manage Profiles page
+ - Fixed app crash caused by invalid proxy server settings
+ - Game update engine bugfixes and stability improvements
+ - Game execution error handling
+
+#### Improvements
+ - Español translation (thanks to Darwin Gonzalez)
+ - "Search on dmowiki.com" feature
+ - Custom twitter source is back! Now launcher is subscribed to @dmo_russian only for RU/UA regions. Rest of World will see @DMOWiki twitter by default. Moreover, you can select any other Twitter user. Finally :)
+
+## Version 3.1.120 (hotfix)
+ - Fixed application crash on closing
+ - GameKing migration for Aeria and Joymax (ranking not available yet)
+ - Locale Emulator 2.1.0.0 support (it is compatible with GameGuard)
+
 ## Version 3.1
 #### Common
  - NT Locale Emulator Advance support (AppLocale not working on Windows 10)
