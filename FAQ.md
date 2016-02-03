@@ -8,6 +8,8 @@ Sometimes this can happen for Aeria. You can try following:
 1. Try to use your email instead of login name
 2. If it doesn't help, try to enable "Manual authentication" option in profile settings. This will redirect you to native Aeria login page just like original launcher.
 
+If it still doesn't help, contact the developers by goldrenard@gmail.com
+
 ### Launcher crashes at startup without any message
 
 There is a chance to catch some crash information.
