@@ -15,7 +15,7 @@ If it still doesn't help, contact the developers by goldrenard@gmail.com
 There is a chance to catch some crash information.
 
 - First of all, delete existent logs from the folder:
-`C:\Users\Renard\AppData\Roaming\<YOU_PROFILE>\AdvancedLauncher\Logs`. Open the launcher to reproduce the crash and look for new log file.
+`C:\Users\<YOUR_PROFILE>\AppData\Roaming\GoldRenard\AdvancedLauncher\Logs`. Open the launcher to reproduce the crash and look for new log file.
 
 - Second, open a Windows Event Viewer (`eventvwr.msc` in command line) and find some useful information about `AdvancedLauncher.exe` crash in Windows Logs > Application. You need the content of details tab in XML mode.
 
