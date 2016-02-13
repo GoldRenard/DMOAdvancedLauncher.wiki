@@ -15,7 +15,7 @@ If it still doesn't help, open an [Issue](https://github.com/GoldRenard/DMOAdvan
 There is a chance to catch some crash information.
 
 - First of all, delete existent logs from the folder:
-`C:\Users\<YOUR_PROFILE>\AppData\Roaming\GoldRenard\AdvancedLauncher\Logs`. Open the launcher to reproduce the crash and look for new log file.
+`C:\Users\<YOUR_PROFILE>\AppData\Roaming\GoldRenard\AdvancedLauncher\Logs` (or just enter `%APPDATA%\GoldRenard\AdvancedLauncher\Logs` in address bar of Windows Explorer. Open the launcher to reproduce the crash and look for new log files.
 
 - Second, open a Windows Event Viewer (`eventvwr.msc` in command line) and find some useful information about `AdvancedLauncher.exe` crash in Windows Logs > Application. You need the content of details tab in XML mode.
 
